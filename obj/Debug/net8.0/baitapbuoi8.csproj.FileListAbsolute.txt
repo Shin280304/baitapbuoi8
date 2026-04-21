@@ -1,0 +1,14 @@
+C:\Users\Laptop\Downloads\baitapbuoi8\bin\Debug\net8.0\baitapbuoi8.exe
+C:\Users\Laptop\Downloads\baitapbuoi8\bin\Debug\net8.0\baitapbuoi8.deps.json
+C:\Users\Laptop\Downloads\baitapbuoi8\bin\Debug\net8.0\baitapbuoi8.runtimeconfig.json
+C:\Users\Laptop\Downloads\baitapbuoi8\bin\Debug\net8.0\baitapbuoi8.dll
+C:\Users\Laptop\Downloads\baitapbuoi8\bin\Debug\net8.0\baitapbuoi8.pdb
+C:\Users\Laptop\Downloads\baitapbuoi8\obj\Debug\net8.0\baitapbuoi8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Laptop\Downloads\baitapbuoi8\obj\Debug\net8.0\baitapbuoi8.AssemblyInfoInputs.cache
+C:\Users\Laptop\Downloads\baitapbuoi8\obj\Debug\net8.0\baitapbuoi8.AssemblyInfo.cs
+C:\Users\Laptop\Downloads\baitapbuoi8\obj\Debug\net8.0\baitapbuoi8.csproj.CoreCompileInputs.cache
+C:\Users\Laptop\Downloads\baitapbuoi8\obj\Debug\net8.0\baitapbuoi8.dll
+C:\Users\Laptop\Downloads\baitapbuoi8\obj\Debug\net8.0\refint\baitapbuoi8.dll
+C:\Users\Laptop\Downloads\baitapbuoi8\obj\Debug\net8.0\baitapbuoi8.pdb
+C:\Users\Laptop\Downloads\baitapbuoi8\obj\Debug\net8.0\baitapbuoi8.genruntimeconfig.cache
+C:\Users\Laptop\Downloads\baitapbuoi8\obj\Debug\net8.0\ref\baitapbuoi8.dll
